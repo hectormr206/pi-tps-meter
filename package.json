@@ -1,0 +1,13 @@
+{
+  "name": "pi-tps-meter",
+  "version": "1.0.0",
+  "description": "Tokens-per-second and time-to-first-token meter for Pi and Gentle Shell, with rules that keep buffered or bursty responses from inflating the rate.",
+  "keywords": ["pi-package", "pi-extension", "gentle-shell-package", "gentle-shell-extension", "tokens-per-second", "ttft"],
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/hectormr206/pi-tps-meter.git" },
+  "files": ["extensions", "lib", "README.md", "CHANGELOG.md", "LICENSE"],
+  "pi": { "extensions": ["./extensions"] },
+  "scripts": { "test": "node --experimental-strip-types --test tests/*.test.ts" },
+  "engines": { "node": ">=22.6" }
+}
